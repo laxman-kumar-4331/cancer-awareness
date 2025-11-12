@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cancer Awareness & Support</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header / Banner -->
+  <header class="Header">    
+    <div class="banner">
+      <h1>Cancer Awareness & Support</h1>
+      <p>Together we can fight, support, and spread hope.</p>
+      <a href="#contact" class="btn">Get in Touch</a>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section class="about">
+    <h2>About the Cause</h2>
+    <p>
+      Cancer affects millions of people around the world. Awareness, early
+      detection, and emotional support can save lives. Join us in spreading
+      knowledge, empathy, and hope.
+    </p>
+  </section>
+
+  <!-- Quotes Section -->
+  <section class="quotes">
+    <h2>Daily Motivation</h2>
+    <div class="quote-box">
+      <p id="quote">Loading inspiring words...</p>
+      <p id="author"></p>
+    </div>
+    <button id="new-quote">New Quote</button>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Cancer Awareness & Support | Together for Hope</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
